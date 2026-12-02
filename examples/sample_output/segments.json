@@ -1,0 +1,677 @@
+{
+  "example_only": true,
+  "segments": [
+    {
+      "seg_id": "S001",
+      "block_id": "p1-b0002",
+      "page": 1,
+      "bbox": [
+        55.0,
+        110.0,
+        280.01,
+        120.99
+      ],
+      "type": "paragraph",
+      "text": "Example Journal 12(3), 2026 · DOI: 10.1234/example.2026.001",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 2
+    },
+    {
+      "seg_id": "S002",
+      "block_id": "p1-b0003",
+      "page": 1,
+      "bbox": [
+        55.0,
+        134.0,
+        99.02,
+        150.49
+      ],
+      "type": "heading",
+      "text": "Abstract",
+      "section_id": "sec01",
+      "section_title": "Abstract",
+      "reading_order": 3
+    },
+    {
+      "seg_id": "S003",
+      "block_id": "p1-b0009",
+      "page": 1,
+      "bbox": [
+        55.0,
+        354.74,
+        127.71,
+        371.23
+      ],
+      "type": "heading",
+      "text": "1 Introduction",
+      "section_id": "sec02",
+      "section_title": "1 Introduction",
+      "reading_order": 9
+    },
+    {
+      "seg_id": "S004",
+      "block_id": "p1-b0010",
+      "page": 1,
+      "bbox": [
+        55.0,
+        390.74,
+        489.03,
+        403.79
+      ],
+      "type": "paragraph",
+      "text": "Reading order is a prerequisite for reliable literature search, citation extraction and table understanding.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 10
+    },
+    {
+      "seg_id": "S005",
+      "block_id": "p1-b0011",
+      "page": 1,
+      "bbox": [
+        55.0,
+        428.18,
+        512.24,
+        441.23
+      ],
+      "type": "paragraph",
+      "text": "Existing extractors often sort text by content-stream order, which mixes the left and right columns line by line.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 11
+    },
+    {
+      "seg_id": "S006",
+      "block_id": "p1-b0012",
+      "page": 1,
+      "bbox": [
+        55.0,
+        466.33,
+        528.63,
+        479.39
+      ],
+      "type": "paragraph",
+      "text": "The problem is structural rather than typographic: the order of words on the page differs from the order in the file.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 12
+    },
+    {
+      "seg_id": "S007",
+      "block_id": "p1-b0013",
+      "page": 1,
+      "bbox": [
+        55.0,
+        505.07,
+        525.45,
+        518.13
+      ],
+      "type": "paragraph",
+      "text": "We hypothesize that line geometry provides sufficient information to recover columns without a language model.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 13
+    },
+    {
+      "seg_id": "S008",
+      "block_id": "p1-b0014",
+      "page": 1,
+      "bbox": [
+        55.0,
+        542.8,
+        543.38,
+        555.85
+      ],
+      "type": "paragraph",
+      "text": "This paper asks whether a lightweight geometric parser can match transformer-based layout models on clean PDFs.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 14
+    },
+    {
+      "seg_id": "S009",
+      "block_id": "p1-b0015",
+      "page": 1,
+      "bbox": [
+        55.0,
+        580.67,
+        111.03,
+        597.16
+      ],
+      "type": "heading",
+      "text": "2 Methods",
+      "section_id": "sec03",
+      "section_title": "2 Methods",
+      "reading_order": 15
+    },
+    {
+      "seg_id": "S010",
+      "block_id": "p1-b0016",
+      "page": 1,
+      "bbox": [
+        55.0,
+        616.67,
+        471.1,
+        629.72
+      ],
+      "type": "paragraph",
+      "text": "The proposed pipeline uses three stages: line extraction, gutter detection and paragraph assembly.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 16
+    },
+    {
+      "seg_id": "S011",
+      "block_id": "p1-b0017",
+      "page": 1,
+      "bbox": [
+        55.0,
+        652.67,
+        452.58,
+        665.72
+      ],
+      "type": "paragraph",
+      "text": "The parser uses bounding-box geometry to identify vertical gutters that no narrow line crosses.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 17
+    },
+    {
+      "seg_id": "S012",
+      "block_id": "p1-b0018",
+      "page": 1,
+      "bbox": [
+        55.0,
+        688.67,
+        440.47,
+        701.72
+      ],
+      "type": "paragraph",
+      "text": "The method requires no manual column annotations and no language-specific training data.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 18
+    },
+    {
+      "seg_id": "S013",
+      "block_id": "p1-b0019",
+      "page": 1,
+      "bbox": [
+        55.0,
+        724.67,
+        451.0,
+        737.72
+      ],
+      "type": "paragraph",
+      "text": "The table algorithm applies a line-grid detector to recover merged header cells and row spans.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 19
+    },
+    {
+      "seg_id": "S014",
+      "block_id": "p1-b0020",
+      "page": 1,
+      "bbox": [
+        55.0,
+        760.67,
+        540.26,
+        773.72
+      ],
+      "type": "paragraph",
+      "text": "The formula module preserves equation numbers as separate fields rather than appending them to the formula text.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 20
+    },
+    {
+      "seg_id": "S015",
+      "block_id": "p2-b0000",
+      "page": 2,
+      "bbox": [
+        55.0,
+        55.0,
+        344.34,
+        68.05
+      ],
+      "type": "paragraph",
+      "text": "The parser is implemented in Python and runs on a single CPU core.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 21
+    },
+    {
+      "seg_id": "S016",
+      "block_id": "p2-b0001",
+      "page": 2,
+      "bbox": [
+        55.0,
+        91.0,
+        503.78,
+        104.05
+      ],
+      "type": "paragraph",
+      "text": "We evaluate the parser on 120 two-column articles, 40 three-column articles and 30 single-column articles.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 22
+    },
+    {
+      "seg_id": "S017",
+      "block_id": "p2-b0002",
+      "page": 2,
+      "bbox": [
+        55.0,
+        128.14,
+        105.02,
+        144.63
+      ],
+      "type": "heading",
+      "text": "3 Results",
+      "section_id": "sec04",
+      "section_title": "3 Results",
+      "reading_order": 23
+    },
+    {
+      "seg_id": "S018",
+      "block_id": "p2-b0003",
+      "page": 2,
+      "bbox": [
+        55.0,
+        164.14,
+        416.67,
+        177.2
+      ],
+      "type": "paragraph",
+      "text": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 24
+    },
+    {
+      "seg_id": "S019",
+      "block_id": "p2-b0004",
+      "page": 2,
+      "bbox": [
+        55.0,
+        200.14,
+        494.3,
+        213.2
+      ],
+      "type": "paragraph",
+      "text": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 25
+    },
+    {
+      "seg_id": "S020",
+      "block_id": "p2-b0005",
+      "page": 2,
+      "bbox": [
+        55.0,
+        236.42,
+        354.93,
+        249.47
+      ],
+      "type": "paragraph",
+      "text": "The table module attains an F1 score of 0.91 on merged-header tables.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 26
+    },
+    {
+      "seg_id": "S021",
+      "block_id": "p2-b0006",
+      "page": 2,
+      "bbox": [
+        55.0,
+        272.42,
+        314.76,
+        285.47
+      ],
+      "type": "paragraph",
+      "text": "The parser improves recall for merged cells from 0.74 to 0.89.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 27
+    },
+    {
+      "seg_id": "S022",
+      "block_id": "p2-b0007",
+      "page": 2,
+      "bbox": [
+        55.0,
+        308.42,
+        331.68,
+        321.47
+      ],
+      "type": "paragraph",
+      "text": "The method reduces memory use by 21% relative to the baseline.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 28
+    },
+    {
+      "seg_id": "S023",
+      "block_id": "p2-b0008",
+      "page": 2,
+      "bbox": [
+        55.0,
+        344.42,
+        472.11,
+        357.47
+      ],
+      "type": "paragraph",
+      "text": "Performance decreases when a full-width figure interrupts a column, with accuracy falling to 91.2%.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 29
+    },
+    {
+      "seg_id": "S024",
+      "block_id": "p2-b0009",
+      "page": 2,
+      "bbox": [
+        55.0,
+        380.55,
+        493.23,
+        393.6
+      ],
+      "type": "paragraph",
+      "text": "The parser is associated with a 12% reduction in manual correction time in a user study with five editors.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 30
+    },
+    {
+      "seg_id": "S025",
+      "block_id": "p2-b0010",
+      "page": 2,
+      "bbox": [
+        55.0,
+        417.7,
+        304.25,
+        430.75
+      ],
+      "type": "paragraph",
+      "text": "The method fails on scanned pages that have no text layer.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 31
+    },
+    {
+      "seg_id": "S026",
+      "block_id": "p2-b0011",
+      "page": 2,
+      "bbox": [
+        55.0,
+        453.7,
+        340.64,
+        466.75
+      ],
+      "type": "paragraph",
+      "text": "The system achieves 92.0% accuracy on single-column documents.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 32
+    },
+    {
+      "seg_id": "S027",
+      "block_id": "p2-b0012",
+      "page": 2,
+      "bbox": [
+        55.0,
+        489.7,
+        475.32,
+        502.75
+      ],
+      "type": "paragraph",
+      "text": "The proposed pipeline produces 1.2% fewer reading-order errors than the baseline on dense tables.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 33
+    },
+    {
+      "seg_id": "S028",
+      "block_id": "p2-b0013",
+      "page": 2,
+      "bbox": [
+        55.0,
+        525.69,
+        468.39,
+        538.75
+      ],
+      "type": "paragraph",
+      "text": "The parser enables reliable extraction of references from two-column PDFs, with 98.1% title recall.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 34
+    },
+    {
+      "seg_id": "S029",
+      "block_id": "p2-b0014",
+      "page": 2,
+      "bbox": [
+        55.0,
+        561.82,
+        397.17,
+        574.88
+      ],
+      "type": "paragraph",
+      "text": "The method outperforms the baseline when columns contain spanning equations.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 35
+    },
+    {
+      "seg_id": "S030",
+      "block_id": "p2-b0015",
+      "page": 2,
+      "bbox": [
+        55.0,
+        597.82,
+        123.02,
+        614.31
+      ],
+      "type": "heading",
+      "text": "4 Discussion",
+      "section_id": "sec05",
+      "section_title": "4 Discussion",
+      "reading_order": 36
+    },
+    {
+      "seg_id": "S031",
+      "block_id": "p2-b0016",
+      "page": 2,
+      "bbox": [
+        55.0,
+        633.82,
+        350.14,
+        646.88
+      ],
+      "type": "paragraph",
+      "text": "The results show that line geometry is sufficient for clean digital PDFs.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 37
+    },
+    {
+      "seg_id": "S032",
+      "block_id": "p2-b0017",
+      "page": 2,
+      "bbox": [
+        55.0,
+        669.82,
+        437.29,
+        682.88
+      ],
+      "type": "paragraph",
+      "text": "The parser does not require a language model and therefore runs on commodity hardware.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 38
+    },
+    {
+      "seg_id": "S033",
+      "block_id": "p2-b0018",
+      "page": 2,
+      "bbox": [
+        55.0,
+        705.82,
+        496.94,
+        718.88
+      ],
+      "type": "paragraph",
+      "text": "Accuracy is lower for pages with spanning figures because a figure can split a column into several bands.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 39
+    },
+    {
+      "seg_id": "S034",
+      "block_id": "p2-b0019",
+      "page": 2,
+      "bbox": [
+        55.0,
+        742.82,
+        394.0,
+        755.88
+      ],
+      "type": "paragraph",
+      "text": "The method is not evaluated on handwritten annotations or low-resolution scans.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 40
+    },
+    {
+      "seg_id": "S035",
+      "block_id": "p3-b0000",
+      "page": 3,
+      "bbox": [
+        55.0,
+        55.0,
+        420.38,
+        68.05
+      ],
+      "type": "paragraph",
+      "text": "The table detector depends on ruling lines and may miss tables without visible borders.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 41
+    },
+    {
+      "seg_id": "S036",
+      "block_id": "p3-b0001",
+      "page": 3,
+      "bbox": [
+        55.0,
+        91.0,
+        428.83,
+        104.05
+      ],
+      "type": "paragraph",
+      "text": "The system may confuse a narrow figure caption with a column gutter in unusual layouts.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 42
+    },
+    {
+      "seg_id": "S037",
+      "block_id": "p3-b0002",
+      "page": 3,
+      "bbox": [
+        55.0,
+        127.0,
+        124.36,
+        143.49
+      ],
+      "type": "heading",
+      "text": "5 Conclusion",
+      "section_id": "sec06",
+      "section_title": "5 Conclusion",
+      "reading_order": 43
+    },
+    {
+      "seg_id": "S038",
+      "block_id": "p3-b0003",
+      "page": 3,
+      "bbox": [
+        55.0,
+        163.0,
+        519.62,
+        176.05
+      ],
+      "type": "paragraph",
+      "text": "We conclude that a geometry-aware parser can recover reading order and table structure from scientific PDFs.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 44
+    },
+    {
+      "seg_id": "S039",
+      "block_id": "p3-b0004",
+      "page": 3,
+      "bbox": [
+        55.0,
+        200.44,
+        463.13,
+        213.49
+      ],
+      "type": "paragraph",
+      "text": "The parser achieves 97.4% accuracy on two-column articles and 94.1% on three-column articles.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 45
+    },
+    {
+      "seg_id": "S040",
+      "block_id": "p3-b0005",
+      "page": 3,
+      "bbox": [
+        55.0,
+        236.44,
+        435.17,
+        249.49
+      ],
+      "type": "paragraph",
+      "text": "The method reduces table errors by 38% and memory use by 21% relative to the baseline.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 46
+    },
+    {
+      "seg_id": "S041",
+      "block_id": "p3-b0006",
+      "page": 3,
+      "bbox": [
+        55.0,
+        272.44,
+        423.56,
+        285.49
+      ],
+      "type": "paragraph",
+      "text": "Future work should evaluate the parser on scanned documents and multilingual papers.",
+      "section_id": null,
+      "section_title": null,
+      "reading_order": 47
+    },
+    {
+      "seg_id": "S042",
+      "block_id": "p3-b0007",
+      "page": 3,
+      "bbox": [
+        55.0,
+        308.43,
+        108.69,
+        322.86
+      ],
+      "type": "heading",
+      "text": "References",
+      "section_id": "sec07",
+      "section_title": "References",
+      "reading_order": 48
+    }
+  ]
+}

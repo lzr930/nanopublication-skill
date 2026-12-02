@@ -1,0 +1,38 @@
+{
+  "example_only": true,
+  "knowledge_points": [
+    {
+      "id": "np:f35f6ede73cc7fb7",
+      "statement": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+      "predicate": "achieves",
+      "evidence": {
+        "page": 2,
+        "section_id": "sec04",
+        "quote": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "np:24e4b3a182c9338c",
+      "statement": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+      "predicate": "outperforms",
+      "evidence": {
+        "page": 2,
+        "section_id": "sec04",
+        "quote": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "np:21817ddd3372fc4e",
+      "statement": "The table module attains an F1 score of 0.91 on merged-header tables.",
+      "predicate": "achieves",
+      "evidence": {
+        "page": 2,
+        "section_id": "sec04",
+        "quote": "The table module attains an F1 score of 0.91 on merged-header tables."
+      },
+      "confidence": 0.9
+    }
+  ]
+}

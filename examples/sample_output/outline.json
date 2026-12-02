@@ -1,0 +1,54 @@
+{
+  "example_only": true,
+  "outline": [
+    {
+      "id": "sec01",
+      "title": "Abstract",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec02",
+      "title": "1 Introduction",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec03",
+      "title": "2 Methods",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec04",
+      "title": "3 Results",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2
+    },
+    {
+      "id": "sec05",
+      "title": "4 Discussion",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2
+    },
+    {
+      "id": "sec06",
+      "title": "5 Conclusion",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "id": "sec07",
+      "title": "References",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3
+    }
+  ]
+}

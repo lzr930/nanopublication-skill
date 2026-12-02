@@ -52,7 +52,7 @@
         "path": "examples/sample_output/result.example.json",
         "type": "data",
         "format": "json",
-        "checksum_sha256": "28736ce1b67fa760da6929de1f59b2a3ac3cb76611a11bc7b0d60bdb8f85e19f"
+        "checksum_sha256": "900b4d5d30ce8dbb048e326be95867b9bbfcd9f252f5088b85cda9d439e96a85"
       },
       {
         "id": "notes-md",
@@ -110,28 +110,18 @@
       "name": "evidence_anchor_coverage",
       "type": "data",
       "produced_by": [
-        "result-json"
+        "result-json",
+        "notes-md"
       ],
-      "comparison_method": "exact_match",
-      "tolerance": 0.0
+      "comparison_method": "custom"
     },
     {
-      "name": "quote_fidelity",
+      "name": "paper_card_field_coverage",
       "type": "data",
       "produced_by": [
         "result-json"
       ],
-      "comparison_method": "custom",
-      "tolerance": 0.0
-    },
-    {
-      "name": "source_field_coverage",
-      "type": "data",
-      "produced_by": [
-        "result-json"
-      ],
-      "comparison_method": "json_diff",
-      "tolerance": 0.2
+      "comparison_method": "custom"
     },
     {
       "name": "contract_field_resolution",

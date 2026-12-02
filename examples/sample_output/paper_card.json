@@ -1,0 +1,72 @@
+{
+  "example_only": true,
+  "case_id": "demo-001",
+  "paper": {
+    "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+    "authors": "A. Researcher, B. Coauthor and C. Writer",
+    "year": "2026",
+    "doi": "10.1234/example.2026.001",
+    "venue": "Example Journal",
+    "source_file": "paper.pdf",
+    "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+    "pages": 3
+  },
+  "abstract": "Synthetic three-page demo paper used to exercise PDF parsing and nanopublication extraction; not an official challenge case.",
+  "page_count": 3,
+  "sections": [
+    {
+      "id": "sec01",
+      "title": "Abstract",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec02",
+      "title": "1 Introduction",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec03",
+      "title": "2 Methods",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "id": "sec04",
+      "title": "3 Results",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2
+    },
+    {
+      "id": "sec05",
+      "title": "4 Discussion",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2
+    },
+    {
+      "id": "sec06",
+      "title": "5 Conclusion",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "id": "sec07",
+      "title": "References",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3
+    }
+  ],
+  "source": {
+    "file": "paper.pdf",
+    "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+    "backend": "pymupdf"
+  }
+}
