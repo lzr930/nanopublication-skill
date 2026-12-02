@@ -178,7 +178,7 @@ Call:
 python scripts/build_nanopub.py --input examples/sample_case --work /tmp/work --output /tmp/out
 ```
 
-The example output in `examples/sample_output.example.json` is a **three-claim
+The example output in `examples/sample_output/result.example.json` is a **three-claim
 illustration only**, generated from the synthetic demo paper. It is not an
 official case result and must not be submitted as one.
 
@@ -202,3 +202,4 @@ official case result and must not be submitted as one.
   `references/method.md`).
 - Tests: `tests/test_nanopub.py` (unit tests) and `tests/make_sample.py`
   (synthetic three-page paper generator).
+

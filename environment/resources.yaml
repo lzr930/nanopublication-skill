@@ -29,7 +29,7 @@ resources:
   - path: examples/sample_case/case.json
     kind: example_input
     required: false
-  - path: examples/sample_output.example.json
+  - path: examples/sample_output/result.example.json
     kind: example_output
     required: false
 notes:
@@ -37,3 +37,4 @@ notes:
   entrypoint: "python scripts/build_nanopub.py --input /input --work /app/work --output /app/output"
   network_required: false
   gpu_required: false
+
