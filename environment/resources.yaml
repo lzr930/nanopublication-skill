@@ -1,0 +1,39 @@
+resources:
+  - path: SKILL.md
+    kind: instructions
+    required: true
+  - path: scripts/build_nanopub.py
+    kind: entrypoint
+    required: true
+  - path: scripts/nanopub.py
+    kind: module
+    required: true
+  - path: scripts/pdfdoc
+    kind: vendored_parser
+    required: true
+  - path: requirements.txt
+    kind: dependency_manifest
+    required: true
+  - path: requirements-ocr.txt
+    kind: optional_dependency_manifest
+    required: false
+  - path: references/field_dictionary.md
+    kind: documentation
+    required: true
+  - path: references/method.md
+    kind: documentation
+    required: true
+  - path: references/troubleshooting.md
+    kind: documentation
+    required: true
+  - path: examples/sample_case/case.json
+    kind: example_input
+    required: false
+  - path: examples/sample_output.example.json
+    kind: example_output
+    required: false
+notes:
+  python: "3.11"
+  entrypoint: "python scripts/build_nanopub.py --input /input --work /app/work --output /app/output"
+  network_required: false
+  gpu_required: false

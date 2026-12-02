@@ -1,0 +1,2092 @@
+{
+  "case_id": "demo-001",
+  "status": "success",
+  "paper": {
+    "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+    "authors": "A. Researcher, B. Coauthor and C. Writer",
+    "year": "2026",
+    "doi": "10.1234/example.2026.001",
+    "venue": "Example Journal",
+    "source_file": "paper.pdf",
+    "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+    "pages": 3
+  },
+  "source": {
+    "file": "paper.pdf",
+    "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+    "pages": 3
+  },
+  "assertions": [
+    {
+      "id": "np:f35f6ede73cc7fb7",
+      "ordinal": 1,
+      "statement": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+      "assertion": {
+        "subject": {
+          "label": "parser",
+          "entity_type": "method"
+        },
+        "predicate": "achieves",
+        "object": {
+          "label": "97.4% paragraph-order accuracy on the 120 two-column articles",
+          "entity_type": "data",
+          "value": "97.4%"
+        },
+        "conditions": [
+          "on the 120 two-column articles"
+        ],
+        "polarity": "positive",
+        "relation_type": "achieves"
+      },
+      "evidence": {
+        "quote": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+        "page": 2,
+        "bbox": [
+          55.0,
+          164.14,
+          416.67,
+          177.2
+        ],
+        "block_id": "p2-b0003",
+        "seg_id": "S019",
+        "section_id": "sec04",
+        "section_title": "3 Results",
+        "section_role": "results",
+        "evidence_type": "direct",
+        "minimal_span": true
+      },
+      "provenance": {
+        "paper": {
+          "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+          "authors": "A. Researcher, B. Coauthor and C. Writer",
+          "year": "2026",
+          "doi": "10.1234/example.2026.001",
+          "venue": "Example Journal",
+          "source_file": "paper.pdf",
+          "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "pages": 3
+        },
+        "source_file": "paper.pdf",
+        "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+        "section": {
+          "id": "sec04",
+          "title": "3 Results",
+          "path": "3",
+          "role": "results"
+        },
+        "parser": "pdfdoc/1.0",
+        "skill_version": "nanopub-skill/1.0"
+      },
+      "confidence": {
+        "score": 0.9,
+        "basis": [
+          "explicit_relation",
+          "numeric_value",
+          "direct_section",
+          "specific_subject"
+        ],
+        "flags": []
+      },
+      "quality_flags": []
+    },
+    {
+      "id": "np:24e4b3a182c9338c",
+      "ordinal": 2,
+      "statement": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+      "assertion": {
+        "subject": {
+          "label": "system",
+          "entity_type": "method"
+        },
+        "predicate": "outperforms",
+        "object": {
+          "label": "baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%",
+          "entity_type": "metric",
+          "value": "94.1%"
+        },
+        "conditions": [
+          "on three-column layouts",
+          "with an accuracy of 94"
+        ],
+        "polarity": "positive",
+        "relation_type": "outperforms"
+      },
+      "evidence": {
+        "quote": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+        "page": 2,
+        "bbox": [
+          55.0,
+          200.14,
+          494.3,
+          213.2
+        ],
+        "block_id": "p2-b0004",
+        "seg_id": "S020",
+        "section_id": "sec04",
+        "section_title": "3 Results",
+        "section_role": "results",
+        "evidence_type": "direct",
+        "minimal_span": true
+      },
+      "provenance": {
+        "paper": {
+          "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+          "authors": "A. Researcher, B. Coauthor and C. Writer",
+          "year": "2026",
+          "doi": "10.1234/example.2026.001",
+          "venue": "Example Journal",
+          "source_file": "paper.pdf",
+          "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "pages": 3
+        },
+        "source_file": "paper.pdf",
+        "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+        "section": {
+          "id": "sec04",
+          "title": "3 Results",
+          "path": "3",
+          "role": "results"
+        },
+        "parser": "pdfdoc/1.0",
+        "skill_version": "nanopub-skill/1.0"
+      },
+      "confidence": {
+        "score": 0.9,
+        "basis": [
+          "explicit_relation",
+          "numeric_value",
+          "direct_section",
+          "specific_subject"
+        ],
+        "flags": []
+      },
+      "quality_flags": []
+    },
+    {
+      "id": "np:21817ddd3372fc4e",
+      "ordinal": 3,
+      "statement": "The table module attains an F1 score of 0.91 on merged-header tables.",
+      "assertion": {
+        "subject": {
+          "label": "table module",
+          "entity_type": "concept"
+        },
+        "predicate": "achieves",
+        "object": {
+          "label": "F1 score of 0.91 on merged-header tables",
+          "entity_type": "metric",
+          "value": "0.91"
+        },
+        "conditions": [
+          "on merged-header tables"
+        ],
+        "polarity": "positive",
+        "relation_type": "achieves"
+      },
+      "evidence": {
+        "quote": "The table module attains an F1 score of 0.91 on merged-header tables.",
+        "page": 2,
+        "bbox": [
+          55.0,
+          236.42,
+          354.93,
+          249.47
+        ],
+        "block_id": "p2-b0005",
+        "seg_id": "S021",
+        "section_id": "sec04",
+        "section_title": "3 Results",
+        "section_role": "results",
+        "evidence_type": "direct",
+        "minimal_span": true
+      },
+      "provenance": {
+        "paper": {
+          "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+          "authors": "A. Researcher, B. Coauthor and C. Writer",
+          "year": "2026",
+          "doi": "10.1234/example.2026.001",
+          "venue": "Example Journal",
+          "source_file": "paper.pdf",
+          "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "pages": 3
+        },
+        "source_file": "paper.pdf",
+        "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+        "section": {
+          "id": "sec04",
+          "title": "3 Results",
+          "path": "3",
+          "role": "results"
+        },
+        "parser": "pdfdoc/1.0",
+        "skill_version": "nanopub-skill/1.0"
+      },
+      "confidence": {
+        "score": 0.9,
+        "basis": [
+          "explicit_relation",
+          "numeric_value",
+          "direct_section",
+          "specific_subject"
+        ],
+        "flags": []
+      },
+      "quality_flags": []
+    }
+  ],
+  "evidence": [],
+  "sources": [
+    {
+      "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+      "authors": "A. Researcher, B. Coauthor and C. Writer",
+      "year": "2026",
+      "doi": "10.1234/example.2026.001",
+      "venue": "Example Journal",
+      "source_file": "paper.pdf",
+      "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+      "pages": 3
+    }
+  ],
+  "qa": {
+    "assertion_count": 3,
+    "assertions_with_evidence": 3,
+    "evidence_coverage": 1.0,
+    "quote_fidelity": 1.0,
+    "source_completeness": 1.0,
+    "source_fields": {
+      "title": true,
+      "authors": true,
+      "year": true,
+      "doi": true,
+      "sha256": true
+    },
+    "mean_confidence": 0.779,
+    "relation_distribution": {
+      "achieves": 5,
+      "associated_with": 1,
+      "enables": 1,
+      "improves": 2,
+      "introduces": 1,
+      "outperforms": 2,
+      "reduces": 5,
+      "reports": 1,
+      "requires": 3,
+      "uses": 2
+    },
+    "flag_counts": {
+      "generic_subject": 2,
+      "indirect_evidence": 7,
+      "negation": 2,
+      "no_numeric_value": 9,
+      "object_is_condition": 1,
+      "tentative_language": 1,
+      "weak_relation": 1
+    },
+    "duplicates_removed": 0,
+    "warnings": [],
+    "example_only": true
+  },
+  "uncertainty": [
+    {
+      "code": "indirect_evidence",
+      "message": "np:d9f19c5a7e55f9c7 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:d8ca1654cec9ebb0 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:2cb41777058d7cd1 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "generic_subject",
+      "message": "np:aee4654b915178e3 uses 'study' as a generic subject",
+      "severity": "info"
+    },
+    {
+      "code": "generic_subject",
+      "message": "np:e77d697031ccbd95 uses 'study' as a generic subject",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:e77d697031ccbd95 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:0ebf5b8272182df9 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:51f948d3d4abce10 comes from an introduction/discussion section",
+      "severity": "info"
+    },
+    {
+      "code": "indirect_evidence",
+      "message": "np:14ae1952346519a1 comes from an introduction/discussion section",
+      "severity": "info"
+    }
+  ],
+  "relation_vocabulary": {
+    "outperforms": "\\b(?:outperform(?:s|ed)?|better than|faster than|slower than|superior to|surpass(?:es|ed)?)\\b",
+    "associated_with": "\\b(?:associat(?:ed|ion)|correlat(?:ed|ion)|related to|predict(?:s|ed|ive)?)\\b",
+    "causes": "\\b(?:caus(?:e|es|ed|al)|lead(?:s|ing)? to|result(?:s|ed)? in)\\b",
+    "improves": "\\b(?:improv(?:e|es|ed|ement)|increase(?:s|d)?|higher|gain(?:s|ed)?|boost(?:s|ed)?)\\b",
+    "reduces": "\\b(?:reduc(?:e|es|ed|tion)|decreas(?:e|es|ed)|lower|drop(?:s|ped)?|mitigat(?:e|es|ed))\\b",
+    "achieves": "\\b(?:achiev(?:e|es|ed)|attain(?:s|ed)?|reach(?:es|ed)?)\\b",
+    "enables": "\\b(?:enabl(?:e|es|ed)|allow(?:s|ed)?|support(?:s|ed)?|facilitat(?:e|es|ed))\\b",
+    "requires": "\\b(?:requir(?:e|es|ed)|depend(?:s|ed)? on|need(?:s|ed)?)\\b",
+    "uses": "\\b(?:us(?:e|es|ed|ing)|employ(?:s|ed|ing)?|leverag(?:e|es|ed)|based on)\\b",
+    "defines": "\\b(?:defin(?:e|es|ed)|refer(?:s|red)? to|is called|we call)\\b",
+    "measures": "\\b(?:measur(?:e|es|ed)|quantif(?:y|ies|ied)|estimate(?:s|d)?)\\b",
+    "introduces": "\\b(?:introduc(?:e|es|ed)|propos(?:e|es)|present(?:s|ed)?|describ(?:e|es|ed))\\b",
+    "reports": "\\b(?:report(?:s|ed)?|find(?:s|ings)?|show(?:s|n)?|demonstrat(?:e|es|ed)|observ(?:e|es|ed)|suggest(?:s|ed)?|indicat(?:e|es|ed))\\b"
+  },
+  "jsonld": {
+    "@context": {
+      "np": "https://w3id.org/np/",
+      "prov": "http://www.w3.org/ns/prov#",
+      "sci": "https://example.org/sci/",
+      "subject": "sci:subject",
+      "predicate": "sci:predicate",
+      "object": "sci:object",
+      "evidence": "sci:evidence",
+      "page": "sci:page",
+      "bbox": "sci:bbox",
+      "quote": "sci:quote",
+      "source": "prov:wasDerivedFrom",
+      "confidence": "sci:confidence"
+    },
+    "@id": "paper:1aa7d1c0426e09b7",
+    "paper": {
+      "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+      "authors": "A. Researcher, B. Coauthor and C. Writer",
+      "year": "2026",
+      "doi": "10.1234/example.2026.001",
+      "venue": "Example Journal",
+      "source_file": "paper.pdf",
+      "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+      "pages": 3
+    },
+    "nanopublications": [
+      {
+        "id": "np:f35f6ede73cc7fb7",
+        "ordinal": 1,
+        "statement": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "achieves",
+          "object": {
+            "label": "97.4% paragraph-order accuracy on the 120 two-column articles",
+            "entity_type": "data",
+            "value": "97.4%"
+          },
+          "conditions": [
+            "on the 120 two-column articles"
+          ],
+          "polarity": "positive",
+          "relation_type": "achieves"
+        },
+        "evidence": {
+          "quote": "The parser achieves 97.4% paragraph-order accuracy on the 120 two-column articles.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            164.14,
+            416.67,
+            177.2
+          ],
+          "block_id": "p2-b0003",
+          "seg_id": "S019",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:24e4b3a182c9338c",
+        "ordinal": 2,
+        "statement": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+        "assertion": {
+          "subject": {
+            "label": "system",
+            "entity_type": "method"
+          },
+          "predicate": "outperforms",
+          "object": {
+            "label": "baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%",
+            "entity_type": "metric",
+            "value": "94.1%"
+          },
+          "conditions": [
+            "on three-column layouts",
+            "with an accuracy of 94"
+          ],
+          "polarity": "positive",
+          "relation_type": "outperforms"
+        },
+        "evidence": {
+          "quote": "The system outperforms the baseline on three-column layouts, with an accuracy of 94.1% versus 88.6%.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            200.14,
+            494.3,
+            213.2
+          ],
+          "block_id": "p2-b0004",
+          "seg_id": "S020",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:21817ddd3372fc4e",
+        "ordinal": 3,
+        "statement": "The table module attains an F1 score of 0.91 on merged-header tables.",
+        "assertion": {
+          "subject": {
+            "label": "table module",
+            "entity_type": "concept"
+          },
+          "predicate": "achieves",
+          "object": {
+            "label": "F1 score of 0.91 on merged-header tables",
+            "entity_type": "metric",
+            "value": "0.91"
+          },
+          "conditions": [
+            "on merged-header tables"
+          ],
+          "polarity": "positive",
+          "relation_type": "achieves"
+        },
+        "evidence": {
+          "quote": "The table module attains an F1 score of 0.91 on merged-header tables.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            236.42,
+            354.93,
+            249.47
+          ],
+          "block_id": "p2-b0005",
+          "seg_id": "S021",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:a9b3661fb8723617",
+        "ordinal": 4,
+        "statement": "The parser improves recall for merged cells from 0.74 to 0.89.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "improves",
+          "object": {
+            "label": "recall for merged cells from 0.74 to 0.89",
+            "entity_type": "metric",
+            "value": "0.74"
+          },
+          "conditions": [
+            "for merged cells from 0"
+          ],
+          "polarity": "positive",
+          "relation_type": "improves"
+        },
+        "evidence": {
+          "quote": "The parser improves recall for merged cells from 0.74 to 0.89.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            272.42,
+            314.76,
+            285.47
+          ],
+          "block_id": "p2-b0006",
+          "seg_id": "S022",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:a524039cf28fc7e4",
+        "ordinal": 5,
+        "statement": "The method reduces memory use by 21% relative to the baseline.",
+        "assertion": {
+          "subject": {
+            "label": "method",
+            "entity_type": "method"
+          },
+          "predicate": "reduces",
+          "object": {
+            "label": "memory use by 21% relative to the baseline",
+            "entity_type": "concept",
+            "value": "21%"
+          },
+          "conditions": [],
+          "polarity": "negative",
+          "relation_type": "reduces"
+        },
+        "evidence": {
+          "quote": "The method reduces memory use by 21% relative to the baseline.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            308.42,
+            331.68,
+            321.47
+          ],
+          "block_id": "p2-b0007",
+          "seg_id": "S023",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:a3af713168d1b188",
+        "ordinal": 6,
+        "statement": "Performance decreases when a full-width figure interrupts a column, with accuracy falling to 91.2%.",
+        "assertion": {
+          "subject": {
+            "label": "Performance",
+            "entity_type": "metric"
+          },
+          "predicate": "reduces",
+          "object": {
+            "label": "outcome",
+            "entity_type": "concept",
+            "value": "91.2%"
+          },
+          "conditions": [
+            "when a full-width figure interrupts a column, with accuracy falling to 91.2%",
+            "when a full-width figure interrupts a column",
+            "with accuracy falling to 91"
+          ],
+          "polarity": "negative",
+          "relation_type": "reduces"
+        },
+        "evidence": {
+          "quote": "Performance decreases when a full-width figure interrupts a column, with accuracy falling to 91.2%.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            344.42,
+            472.11,
+            357.47
+          ],
+          "block_id": "p2-b0008",
+          "seg_id": "S024",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.82,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": [
+            "object_is_condition"
+          ]
+        },
+        "quality_flags": [
+          "object_is_condition"
+        ]
+      },
+      {
+        "id": "np:815acb472256f123",
+        "ordinal": 7,
+        "statement": "The parser is associated with a 12% reduction in manual correction time in a user study with five editors.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "associated_with",
+          "object": {
+            "label": "a 12% reduction in manual correction time in a user study with five editors",
+            "entity_type": "metric",
+            "value": "12%"
+          },
+          "conditions": [
+            "with a 12% reduction in manual correction time in a user study with five editors"
+          ],
+          "polarity": "neutral",
+          "relation_type": "associated_with"
+        },
+        "evidence": {
+          "quote": "The parser is associated with a 12% reduction in manual correction time in a user study with five editors.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            380.55,
+            493.23,
+            393.6
+          ],
+          "block_id": "p2-b0009",
+          "seg_id": "S025",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:72c35e4fdcdf0e5f",
+        "ordinal": 8,
+        "statement": "The system achieves 92.0% accuracy on single-column documents.",
+        "assertion": {
+          "subject": {
+            "label": "system",
+            "entity_type": "method"
+          },
+          "predicate": "achieves",
+          "object": {
+            "label": "92.0% accuracy on single-column documents",
+            "entity_type": "metric",
+            "value": "92.0%"
+          },
+          "conditions": [
+            "on single-column documents"
+          ],
+          "polarity": "positive",
+          "relation_type": "achieves"
+        },
+        "evidence": {
+          "quote": "The system achieves 92.0% accuracy on single-column documents.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            453.7,
+            340.64,
+            466.75
+          ],
+          "block_id": "p2-b0011",
+          "seg_id": "S027",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:dfae557f90fbf85d",
+        "ordinal": 9,
+        "statement": "The parser enables reliable extraction of references from two-column PDFs, with 98.1% title recall.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "enables",
+          "object": {
+            "label": "reliable extraction of references from two-column PDFs, with 98.1% title recall",
+            "entity_type": "metric",
+            "value": "98.1%"
+          },
+          "conditions": [
+            "with 98"
+          ],
+          "polarity": "positive",
+          "relation_type": "enables"
+        },
+        "evidence": {
+          "quote": "The parser enables reliable extraction of references from two-column PDFs, with 98.1% title recall.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            525.69,
+            468.39,
+            538.75
+          ],
+          "block_id": "p2-b0013",
+          "seg_id": "S029",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:a0b6d4cb5d8062ba",
+        "ordinal": 10,
+        "statement": "The parser achieves 97.4% accuracy on two-column articles and 94.1% on three-column articles.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "achieves",
+          "object": {
+            "label": "97.4% accuracy on two-column articles and 94.1% on three-column articles",
+            "entity_type": "data",
+            "value": "97.4%"
+          },
+          "conditions": [
+            "on two-column articles and 94",
+            "on three-column articles"
+          ],
+          "polarity": "positive",
+          "relation_type": "achieves"
+        },
+        "evidence": {
+          "quote": "The parser achieves 97.4% accuracy on two-column articles and 94.1% on three-column articles.",
+          "page": 3,
+          "bbox": [
+            55.0,
+            200.44,
+            463.13,
+            213.49
+          ],
+          "block_id": "p3-b0004",
+          "seg_id": "S038",
+          "section_id": "sec06",
+          "section_title": "5 Conclusion",
+          "section_role": "conclusion",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec06",
+            "title": "5 Conclusion",
+            "path": "5",
+            "role": "conclusion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:b57d2effe222be77",
+        "ordinal": 11,
+        "statement": "The method reduces table errors by 38% and memory use by 21% relative to the baseline.",
+        "assertion": {
+          "subject": {
+            "label": "method",
+            "entity_type": "method"
+          },
+          "predicate": "reduces",
+          "object": {
+            "label": "table errors by 38% and memory use by 21% relative to the baseline",
+            "entity_type": "concept",
+            "value": "38%"
+          },
+          "conditions": [],
+          "polarity": "negative",
+          "relation_type": "reduces"
+        },
+        "evidence": {
+          "quote": "The method reduces table errors by 38% and memory use by 21% relative to the baseline.",
+          "page": 3,
+          "bbox": [
+            55.0,
+            236.44,
+            435.17,
+            249.49
+          ],
+          "block_id": "p3-b0005",
+          "seg_id": "S039",
+          "section_id": "sec06",
+          "section_title": "5 Conclusion",
+          "section_role": "conclusion",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec06",
+            "title": "5 Conclusion",
+            "path": "5",
+            "role": "conclusion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:0625f97b05122f28",
+        "ordinal": 12,
+        "statement": "The parser improves paragraph-order accuracy from 82.1% to 97.4% on a benchmark of 120 two-column articles.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "improves",
+          "object": {
+            "label": "paragraph-order accuracy from 82.1% to 97.4% on a benchmark of 120 two-column articles",
+            "entity_type": "data",
+            "value": "82.1%"
+          },
+          "conditions": [
+            "on a benchmark of 120 two-column articles"
+          ],
+          "polarity": "positive",
+          "relation_type": "improves"
+        },
+        "evidence": {
+          "quote": "The parser improves paragraph-order accuracy from 82.1% to 97.4% on a benchmark of 120 two-column articles.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            245.45,
+            531.77,
+            258.5
+          ],
+          "block_id": "p1-b0006",
+          "seg_id": "S004",
+          "section_id": "sec01",
+          "section_title": "Abstract",
+          "section_role": "abstract",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec01",
+            "title": "Abstract",
+            "path": "1",
+            "role": "abstract"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:d53a69c45740f283",
+        "ordinal": 13,
+        "statement": "The table module reduces merged-cell errors by 38% compared with a rule-based baseline.",
+        "assertion": {
+          "subject": {
+            "label": "table module",
+            "entity_type": "concept"
+          },
+          "predicate": "reduces",
+          "object": {
+            "label": "merged-cell errors by 38% compared with a rule-based baseline",
+            "entity_type": "concept",
+            "value": "38%"
+          },
+          "conditions": [
+            "compared with a rule-based baseline"
+          ],
+          "polarity": "negative",
+          "relation_type": "reduces"
+        },
+        "evidence": {
+          "quote": "The table module reduces merged-cell errors by 38% compared with a rule-based baseline.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            282.74,
+            439.37,
+            295.79
+          ],
+          "block_id": "p1-b0007",
+          "seg_id": "S005",
+          "section_id": "sec01",
+          "section_title": "Abstract",
+          "section_role": "abstract",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec01",
+            "title": "Abstract",
+            "path": "1",
+            "role": "abstract"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:d4de0cb678d82a5b",
+        "ordinal": 14,
+        "statement": "The system achieves a mean latency of 1.8 seconds per page on a single CPU.",
+        "assertion": {
+          "subject": {
+            "label": "system",
+            "entity_type": "method"
+          },
+          "predicate": "achieves",
+          "object": {
+            "label": "mean latency of 1.8 seconds per page on a single CPU",
+            "entity_type": "metric",
+            "value": "1.8 seconds"
+          },
+          "conditions": [
+            "on a single CPU"
+          ],
+          "polarity": "positive",
+          "relation_type": "achieves"
+        },
+        "evidence": {
+          "quote": "The system achieves a mean latency of 1.8 seconds per page on a single CPU.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            318.74,
+            389.77,
+            331.79
+          ],
+          "block_id": "p1-b0008",
+          "seg_id": "S006",
+          "section_id": "sec01",
+          "section_title": "Abstract",
+          "section_role": "abstract",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec01",
+            "title": "Abstract",
+            "path": "1",
+            "role": "abstract"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": [
+            "explicit_relation",
+            "numeric_value",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": []
+        },
+        "quality_flags": []
+      },
+      {
+        "id": "np:173fdbc7903ed311",
+        "ordinal": 15,
+        "statement": "The method outperforms the baseline when columns contain spanning equations.",
+        "assertion": {
+          "subject": {
+            "label": "method",
+            "entity_type": "method"
+          },
+          "predicate": "outperforms",
+          "object": {
+            "label": "baseline when columns contain spanning equations",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [
+            "when columns contain spanning equations"
+          ],
+          "polarity": "positive",
+          "relation_type": "outperforms"
+        },
+        "evidence": {
+          "quote": "The method outperforms the baseline when columns contain spanning equations.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            561.82,
+            397.17,
+            574.88
+          ],
+          "block_id": "p2-b0014",
+          "seg_id": "S030",
+          "section_id": "sec04",
+          "section_title": "3 Results",
+          "section_role": "results",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec04",
+            "title": "3 Results",
+            "path": "3",
+            "role": "results"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.75,
+          "basis": [
+            "explicit_relation",
+            "direct_section",
+            "specific_subject"
+          ],
+          "flags": [
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:d9f19c5a7e55f9c7",
+        "ordinal": 16,
+        "statement": "The parser does not require a language model and therefore runs on commodity hardware.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "requires",
+          "object": {
+            "label": "language model",
+            "entity_type": "method",
+            "value": null
+          },
+          "conditions": [
+            "on commodity hardware"
+          ],
+          "polarity": "negative",
+          "relation_type": "requires"
+        },
+        "evidence": {
+          "quote": "The parser does not require a language model and therefore runs on commodity hardware.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            669.82,
+            437.29,
+            682.88
+          ],
+          "block_id": "p2-b0017",
+          "seg_id": "S032",
+          "section_id": "sec05",
+          "section_title": "4 Discussion",
+          "section_role": "discussion",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec05",
+            "title": "4 Discussion",
+            "path": "4",
+            "role": "discussion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.65,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "negation",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "negation",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:d8ca1654cec9ebb0",
+        "ordinal": 17,
+        "statement": "Accuracy is lower for pages with spanning figures because a figure can split a column into several bands.",
+        "assertion": {
+          "subject": {
+            "label": "Accuracy",
+            "entity_type": "metric"
+          },
+          "predicate": "reduces",
+          "object": {
+            "label": "pages with spanning figures because a figure can split a column into several bands",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [
+            "for pages with spanning figures because a figure can split a column into several bands"
+          ],
+          "polarity": "negative",
+          "relation_type": "reduces"
+        },
+        "evidence": {
+          "quote": "Accuracy is lower for pages with spanning figures because a figure can split a column into several bands.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            705.82,
+            496.94,
+            718.88
+          ],
+          "block_id": "p2-b0018",
+          "seg_id": "S033",
+          "section_id": "sec05",
+          "section_title": "4 Discussion",
+          "section_role": "discussion",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec05",
+            "title": "4 Discussion",
+            "path": "4",
+            "role": "discussion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.65,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:2cb41777058d7cd1",
+        "ordinal": 18,
+        "statement": "The table detector depends on ruling lines and may miss tables without visible borders.",
+        "assertion": {
+          "subject": {
+            "label": "table detector",
+            "entity_type": "concept"
+          },
+          "predicate": "requires",
+          "object": {
+            "label": "ruling lines",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [
+            "on ruling lines and may miss tables without visible borders"
+          ],
+          "polarity": "neutral",
+          "relation_type": "requires"
+        },
+        "evidence": {
+          "quote": "The table detector depends on ruling lines and may miss tables without visible borders.",
+          "page": 3,
+          "bbox": [
+            55.0,
+            55.0,
+            420.38,
+            68.05
+          ],
+          "block_id": "p3-b0000",
+          "seg_id": "S035",
+          "section_id": "sec05",
+          "section_title": "4 Discussion",
+          "section_role": "discussion",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec05",
+            "title": "4 Discussion",
+            "path": "4",
+            "role": "discussion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.57,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "no_numeric_value",
+            "tentative_language"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "no_numeric_value",
+          "tentative_language"
+        ]
+      },
+      {
+        "id": "np:aee4654b915178e3",
+        "ordinal": 19,
+        "statement": "We present a geometry-aware parser that reconstructs reading order from line bounding boxes and column gutters.",
+        "assertion": {
+          "subject": {
+            "label": "study",
+            "entity_type": "concept"
+          },
+          "predicate": "introduces",
+          "object": {
+            "label": "geometry-aware parser that reconstructs reading order from line bounding boxes and column gutters",
+            "entity_type": "method",
+            "value": null
+          },
+          "conditions": [],
+          "polarity": "neutral",
+          "relation_type": "introduces"
+        },
+        "evidence": {
+          "quote": "We present a geometry-aware parser that reconstructs reading order from line bounding boxes and column gutters.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            207.58,
+            539.18,
+            220.63
+          ],
+          "block_id": "p1-b0005",
+          "seg_id": "S003",
+          "section_id": "sec01",
+          "section_title": "Abstract",
+          "section_role": "abstract",
+          "evidence_type": "direct",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec01",
+            "title": "Abstract",
+            "path": "1",
+            "role": "abstract"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.5,
+          "basis": [
+            "explicit_relation",
+            "direct_section"
+          ],
+          "flags": [
+            "generic_subject",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "generic_subject",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:e77d697031ccbd95",
+        "ordinal": 20,
+        "statement": "The results show that line geometry is sufficient for clean digital PDFs.",
+        "assertion": {
+          "subject": {
+            "label": "study",
+            "entity_type": "concept"
+          },
+          "predicate": "reports",
+          "object": {
+            "label": "line geometry is sufficient for clean digital PDFs",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [
+            "for clean digital PDFs"
+          ],
+          "polarity": "neutral",
+          "relation_type": "reports"
+        },
+        "evidence": {
+          "quote": "The results show that line geometry is sufficient for clean digital PDFs.",
+          "page": 2,
+          "bbox": [
+            55.0,
+            633.82,
+            350.14,
+            646.88
+          ],
+          "block_id": "p2-b0016",
+          "seg_id": "S031",
+          "section_id": "sec05",
+          "section_title": "4 Discussion",
+          "section_role": "discussion",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec05",
+            "title": "4 Discussion",
+            "path": "4",
+            "role": "discussion"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.32,
+          "basis": [
+            "explicit_relation"
+          ],
+          "flags": [
+            "generic_subject",
+            "indirect_evidence",
+            "weak_relation",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "generic_subject",
+          "indirect_evidence",
+          "weak_relation",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:0ebf5b8272182df9",
+        "ordinal": 21,
+        "statement": "The proposed pipeline uses three stages: line extraction, gutter detection and paragraph assembly.",
+        "assertion": {
+          "subject": {
+            "label": "pipeline",
+            "entity_type": "method"
+          },
+          "predicate": "uses",
+          "object": {
+            "label": "three stages: line extraction, gutter detection and paragraph assembly",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [],
+          "polarity": "neutral",
+          "relation_type": "uses"
+        },
+        "evidence": {
+          "quote": "The proposed pipeline uses three stages: line extraction, gutter detection and paragraph assembly.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            616.67,
+            471.1,
+            629.72
+          ],
+          "block_id": "p1-b0016",
+          "seg_id": "S012",
+          "section_id": "sec03",
+          "section_title": "2 Methods",
+          "section_role": "method",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec03",
+            "title": "2 Methods",
+            "path": "2",
+            "role": "method"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.65,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:51f948d3d4abce10",
+        "ordinal": 22,
+        "statement": "The parser uses bounding-box geometry to identify vertical gutters that no narrow line crosses.",
+        "assertion": {
+          "subject": {
+            "label": "parser",
+            "entity_type": "method"
+          },
+          "predicate": "uses",
+          "object": {
+            "label": "bounding-box geometry to identify vertical gutters that no narrow line crosses",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [],
+          "polarity": "neutral",
+          "relation_type": "uses"
+        },
+        "evidence": {
+          "quote": "The parser uses bounding-box geometry to identify vertical gutters that no narrow line crosses.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            652.67,
+            452.58,
+            665.72
+          ],
+          "block_id": "p1-b0017",
+          "seg_id": "S013",
+          "section_id": "sec03",
+          "section_title": "2 Methods",
+          "section_role": "method",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec03",
+            "title": "2 Methods",
+            "path": "2",
+            "role": "method"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.65,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "no_numeric_value"
+        ]
+      },
+      {
+        "id": "np:14ae1952346519a1",
+        "ordinal": 23,
+        "statement": "The method requires no manual column annotations and no language-specific training data.",
+        "assertion": {
+          "subject": {
+            "label": "method",
+            "entity_type": "method"
+          },
+          "predicate": "requires",
+          "object": {
+            "label": "no manual column annotations and no language-specific training data",
+            "entity_type": "concept",
+            "value": null
+          },
+          "conditions": [],
+          "polarity": "negative",
+          "relation_type": "requires"
+        },
+        "evidence": {
+          "quote": "The method requires no manual column annotations and no language-specific training data.",
+          "page": 1,
+          "bbox": [
+            55.0,
+            688.67,
+            440.47,
+            701.72
+          ],
+          "block_id": "p1-b0018",
+          "seg_id": "S014",
+          "section_id": "sec03",
+          "section_title": "2 Methods",
+          "section_role": "method",
+          "evidence_type": "indirect",
+          "minimal_span": true
+        },
+        "provenance": {
+          "paper": {
+            "title": "Geometry-Aware Reading Order and Table Reconstruction for Scientific PDFs",
+            "authors": "A. Researcher, B. Coauthor and C. Writer",
+            "year": "2026",
+            "doi": "10.1234/example.2026.001",
+            "venue": "Example Journal",
+            "source_file": "paper.pdf",
+            "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+            "pages": 3
+          },
+          "source_file": "paper.pdf",
+          "source_sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee",
+          "section": {
+            "id": "sec03",
+            "title": "2 Methods",
+            "path": "2",
+            "role": "method"
+          },
+          "parser": "pdfdoc/1.0",
+          "skill_version": "nanopub-skill/1.0"
+        },
+        "confidence": {
+          "score": 0.65,
+          "basis": [
+            "explicit_relation",
+            "specific_subject"
+          ],
+          "flags": [
+            "indirect_evidence",
+            "negation",
+            "no_numeric_value"
+          ]
+        },
+        "quality_flags": [
+          "indirect_evidence",
+          "negation",
+          "no_numeric_value"
+        ]
+      }
+    ]
+  },
+  "_contract_resolution": {
+    "fields": [
+      "case_id",
+      "status",
+      "paper",
+      "assertions",
+      "evidence",
+      "sources",
+      "qa",
+      "uncertainty"
+    ],
+    "unresolved": []
+  },
+  "example_only": true,
+  "example_note": "Three assertions from the synthetic three-page demo. Not an official case result; do not submit as a formal answer."
+}

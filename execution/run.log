@@ -1,0 +1,11 @@
+[2026-12-03T00:00:00Z] THOUGHT Inspect input: Read case.json and task.md; confirm one PDF and the requested output contract.
+[2026-12-03T00:00:00Z] TOOL Run extraction on synthetic demo: python scripts/build_nanopub.py --input tests/sample_case --work tests/_work4 --output tests/_out4
+[2026-12-03T00:00:00Z] RESULT Synthetic run summary: {"status": "success", "pages": 3, "assertions": 23, "with_evidence": 23, "quote_fidelity": 1.0, "source_completeness": 1.0, "out": "tests\\_out4"}
+[2026-12-03T00:00:00Z] THOUGHT Check atomicity: Inspect triples; confirm earliest relation cue and subject cleanup, not paragraph-level fields.
+[2026-12-03T00:00:00Z] TOOL Run test suite: python tests/test_nanopub.py -v
+[2026-12-03T00:00:00Z] RESULT Tests passed: Ran 8 tests in 2.171s
+OK
+[2026-12-03T00:00:00Z] THOUGHT Check a real paper: Run the same Skill on a public 15-page arXiv PDF to test metadata and reading order outside the synthetic fixture.
+[2026-12-03T00:00:00Z] RESULT Real paper summary: {"status": "success", "pages": 15, "assertions": 32, "with_evidence": 32, "quote_fidelity": 1.0, "source_completeness": 0.8, "out": "tests\\_real_out"}
+[2026-12-03T00:00:00Z] THOUGHT Package honestly: Write the ARM bundle with example output marked example; do not include hidden-case answers or local test dumps.
+[2026-12-03T00:00:00Z] RESULT Bundle check: bundle_ready

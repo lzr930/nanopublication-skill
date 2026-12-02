@@ -1,0 +1,124 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "assertion_granularity",
+      "metric": "assertions_per_paper",
+      "actual_value": "23 assertions from a 3-page synthetic paper; 32 from a 15-page real paper",
+      "reference_value": "one assertion per checkable claim, not one paragraph per field",
+      "score": 1.0,
+      "tolerance": 3.0,
+      "evidence_artifact": "result-json",
+      "explanation": "Each assertion is a single source sentence; no paragraph is pasted into the statement field."
+    },
+    {
+      "target": "evidence_anchor_coverage",
+      "metric": "exact_match",
+      "actual_value": "23/23 and 32/32 assertions with page and bbox; quote fidelity 1.0 in both",
+      "reference_value": "every assertion returns to a page, bbox, block and section",
+      "score": 1.0,
+      "tolerance": 0.0,
+      "evidence_artifact": "result-json",
+      "explanation": "Quote fidelity is an exact substring check against the parsed segment text, not a similarity score."
+    },
+    {
+      "target": "source_completeness",
+      "metric": "fraction",
+      "actual_value": "1.0 on the synthetic paper; 0.8 on the real arXiv paper because the PDF has no DOI",
+      "reference_value": "title, authors, year, DOI and SHA-256 where reported",
+      "score": 1.0,
+      "tolerance": 0.2,
+      "evidence_artifact": "result-json",
+      "explanation": "The missing DOI is reported in qa.warnings and uncertainty; it is not invented."
+    },
+    {
+      "target": "contract_field_resolution",
+      "metric": "json_diff",
+      "actual_value": "8/8 requested fields resolved, 0 unresolved on the example",
+      "reference_value": "all original output_contract fields present, case_id preserved",
+      "score": 1.0,
+      "tolerance": 0.0,
+      "evidence_artifact": "result-json",
+      "explanation": "_contract_resolution lists requested fields, aliases and unresolved names."
+    },
+    {
+      "target": "machine_readable_export",
+      "metric": "custom",
+      "actual_value": "JSON, JSON-LD and JSONL written on every successful run",
+      "reference_value": "downstream parser can read the result without manual cleaning",
+      "score": 1.0,
+      "tolerance": 0.0,
+      "evidence_artifact": "result-json",
+      "explanation": "The JSON-LD has a @context and one node per nanopublication; JSONL has one assertion per line."
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "section_role_weight",
+      "outcome_metric": "finding_share",
+      "range": "abstract/results/conclusion weighted above method/introduction",
+      "outcome_range": "findings are ranked first; method claims still appear when explicit"
+    },
+    {
+      "param": "numeric_support",
+      "outcome_metric": "mean_confidence",
+      "range": "numeric vs no numeric value",
+      "outcome_range": "numeric claims gain 0.15 confidence; no-numeric claims are flagged, not dropped"
+    },
+    {
+      "param": "pdf_page_count",
+      "outcome_metric": "assertion_count",
+      "range": "3 to 15 pages",
+      "outcome_range": "23 to 32 assertions; the cap is 32, so longer papers are sampled by section rank"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "page_count",
+      "min": 1,
+      "max": 15,
+      "unit": "pages",
+      "tested": true
+    },
+    {
+      "param": "column_count",
+      "min": 1,
+      "max": 3,
+      "unit": "columns",
+      "tested": true
+    },
+    {
+      "param": "ocr_dpi",
+      "min": 200,
+      "max": 400,
+      "unit": "dpi",
+      "tested": false
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "input directory has no PDF",
+      "symptom": "status=failed, result.json still written, uncertainty contains no_pdf",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "PDF is truncated or malformed",
+      "symptom": "status=failed, error=parse_failed, no invented assertions",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "scanned PDF without OCR backend",
+      "symptom": "status=partial, uncertainty contains no_text_layer or ocr_unavailable",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "paper has no DOI",
+      "symptom": "doi='', source_completeness=0.8, qa warning missing_doi; no DOI invented",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "requested output_contract field has no canonical equivalent",
+      "symptom": "field is null and listed in _contract_resolution.unresolved",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ]
+}

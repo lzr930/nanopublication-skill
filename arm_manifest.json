@@ -1,0 +1,174 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Nanopublication Skill (阅读14｜Nanopublication)",
+    "challenge_id": "product-arena-09-0e8befd4",
+    "target_claims": [
+      "A paragraph becomes multiple individually checkable assertions, not one pasted block",
+      "Every assertion has a verbatim minimal quote with page, bbox, block and section",
+      "Paper, authors, year, DOI and PDF hash are recorded, and missing fields stay missing",
+      "JSON, JSON-LD and JSONL exports are directly parseable with the requested contract fields"
+    ]
+  },
+  "entrypoint": "scripts/build_nanopub.py",
+  "entrypoint_args": [
+    "--input",
+    "/input",
+    "--work",
+    "/app/work",
+    "--output",
+    "/app/output"
+  ],
+  "agents_used": [
+    {
+      "agent_id": "doubao-main",
+      "role": "author, runner and packager"
+    }
+  ],
+  "skills_used": [
+    {
+      "skill_id": "nanopublication-evidence",
+      "version": "1.0.0"
+    }
+  ],
+  "environment": {
+    "python_version": "3.11",
+    "dependencies": "requirements.txt",
+    "extra_packages": [
+      "rapidocr-onnxruntime (optional OCR)"
+    ],
+    "estimated_runtime_minutes": 2.0,
+    "gpu_required": false
+  },
+  "execution": {
+    "ran_at": "2026-12-03T00:00:00Z",
+    "ran_by": "agent:doubao-main",
+    "wall_time_s": 12.0,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "artifacts": [
+      {
+        "id": "example-output",
+        "path": "examples/sample_output.example.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "28736ce1b67fa760da6929de1f59b2a3ac3cb76611a11bc7b0d60bdb8f85e19f"
+      },
+      {
+        "id": "example-input",
+        "path": "examples/sample_case/case.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "62979debe695eb39665a20899c26f934482d6b7d4c19dbdbe909545adffd4107"
+      },
+      {
+        "id": "characterization-json",
+        "path": "characterization.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "20e91f4b2f42b9ac8c2b57718da7215426c021c2d42c68799e724bfb53abf1a4"
+      },
+      {
+        "id": "benchmark-json",
+        "path": "benchmark/results.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "3dae2c5ee833ec005f870f1f07c591ab03cf4fabbe6f00fa78f742e873bf6e96"
+      },
+      {
+        "id": "selfcheck-json",
+        "path": "results/selfcheck.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "4362ce83a0b44b1a981990d9cd7b92c60c3f99335ba283dadcd76436dfb75728"
+      },
+      {
+        "id": "run-log",
+        "path": "execution/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "a000f3614b07e245c2fdc30dd8796a7e0b1f6482d8d1204b29aa6b775669d723"
+      },
+      {
+        "id": "trace-jsonl",
+        "path": "trace/trace.jsonl",
+        "type": "data",
+        "format": "jsonl",
+        "checksum_sha256": "10125071db848732463f332ff3bdd1eb592628281de24b83da0c7648f63b3abf"
+      }
+    ]
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 10
+  },
+  "expected_outputs": [
+    {
+      "name": "assertion_granularity",
+      "type": "data",
+      "produced_by": [
+        "example-output"
+      ],
+      "comparison_method": "custom"
+    },
+    {
+      "name": "evidence_anchor_coverage",
+      "type": "data",
+      "produced_by": [
+        "example-output"
+      ],
+      "comparison_method": "exact_match",
+      "tolerance": 0.0
+    },
+    {
+      "name": "quote_fidelity",
+      "type": "data",
+      "produced_by": [
+        "example-output",
+        "selfcheck-json"
+      ],
+      "comparison_method": "custom",
+      "tolerance": 0.0
+    },
+    {
+      "name": "source_field_coverage",
+      "type": "data",
+      "produced_by": [
+        "example-output",
+        "selfcheck-json"
+      ],
+      "comparison_method": "json_diff",
+      "tolerance": 0.2
+    },
+    {
+      "name": "contract_field_resolution",
+      "type": "data",
+      "produced_by": [
+        "example-output"
+      ],
+      "comparison_method": "json_diff",
+      "tolerance": 0.0
+    },
+    {
+      "name": "machine_readable_export",
+      "type": "data",
+      "produced_by": [
+        "example-output"
+      ],
+      "comparison_method": "custom"
+    }
+  ],
+  "handoff": {
+    "next_suggestion": "Run the Skill on the three fixed cases; inspect qa.warnings, unresolved contract fields and low-confidence assertions before treating a run as complete.",
+    "next_owner_hint": {
+      "modality": "execution",
+      "suggested_role": "human-reviewer",
+      "rationale": "The challenge is human_review_only; the reviewer should check granularity, quote support and provenance rather than a numeric reproduction."
+    }
+  },
+  "characterization": {
+    "path": "characterization.json"
+  }
+}

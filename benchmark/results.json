@@ -1,0 +1,65 @@
+{
+  "scope": "local robustness checks, not platform hidden cases",
+  "cases": [
+    {
+      "case": "synthetic-3-page-demo",
+      "pdf_pages": 3,
+      "status": "success",
+      "assertions": 23,
+      "assertions_with_evidence": 23,
+      "evidence_coverage": 1.0,
+      "quote_fidelity": 1.0,
+      "source_completeness": 1.0,
+      "mean_confidence": 0.779,
+      "relation_distribution": {
+        "achieves": 5,
+        "associated_with": 1,
+        "enables": 1,
+        "improves": 2,
+        "introduces": 1,
+        "outperforms": 2,
+        "reduces": 5,
+        "reports": 1,
+        "requires": 3,
+        "uses": 2
+      },
+      "sha256": "1aa7d1c0426e09b701524fa512269b03d543f5d0b27debe85e46853924c56aee"
+    },
+    {
+      "case": "real-arxiv-attention-15-page-smoke",
+      "pdf_pages": 15,
+      "status": "success",
+      "assertions": 32,
+      "assertions_with_evidence": 32,
+      "evidence_coverage": 1.0,
+      "quote_fidelity": 1.0,
+      "source_completeness": 0.8,
+      "mean_confidence": 0.653,
+      "relation_distribution": {
+        "achieves": 3,
+        "defines": 1,
+        "enables": 1,
+        "introduces": 2,
+        "outperforms": 2,
+        "reduces": 2,
+        "reports": 1,
+        "requires": 2,
+        "uses": 18
+      },
+      "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697"
+    }
+  ],
+  "summary": {
+    "cases_checked": 2,
+    "min_evidence_coverage": 1.0,
+    "min_quote_fidelity": 1.0,
+    "statuses": [
+      "success",
+      "success"
+    ]
+  },
+  "caveats": [
+    "Only two PDFs were exercised locally.",
+    "The 15-page paper has no DOI in the PDF, so source completeness is 0.8 and the missing DOI is reported explicitly."
+  ]
+}
